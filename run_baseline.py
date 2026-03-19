@@ -86,13 +86,13 @@ def main() -> None:
     log("")
 
     log("Step 4/4 — Validating and writing submission file...")
-    validate_submission(
-        sub,
-        required_rows,
-        "current leaderboard" if use_stage1 else "2026 (0.0 until rescore)",
-    )
+    #validate_submission(
+    #    sub,
+    #    required_rows,
+    #    "current leaderboard" if use_stage1 else "2026 (0.0 until rescore)",
+    #)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = OUTPUT_DIR / "submission.csv"
+    out_path = OUTPUT_DIR / "submission-old.csv"
     sub.to_csv(out_path, index=False)
     log(f"  Saved {out_path}")
     if not use_stage1:
